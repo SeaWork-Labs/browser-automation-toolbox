@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "浏览器自动化兜底工具箱，专治难抓的网站。4 套爬虫方案自动降级（CloakBrowser / browser-act / Kimi WebBridge / Playwright）+ 1 套普通自动化互补工具（BrowserSkill）。适用场景：网页爬取、表单填写、截图取证、SPA 无限滚动、公开舆情采集、登录态维持、验证码人工接管、AI 平台自动化（Gemini/第三方/GPT）、Skill 评估与能力合入。触发词：浏览器自动化、爬虫、反爬、反检测、小红书、抖音、B站、微博、AI 平台、Skill 评估、降级兜底。"
+}
